@@ -1,0 +1,1 @@
+fly volumes create avito_data --region ams --size 1
